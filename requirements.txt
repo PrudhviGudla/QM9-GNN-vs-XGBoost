@@ -1,0 +1,10 @@
+jupyter
+ipykernel
+rdkit
+mlflow
+xgboost
+matplotlib
+seaborn
+pandas
+numpy
+scikit-learn

@@ -1,3 +1,17 @@
+# other
+data/
+final_results/
+mlruns/
+processed_data/
+result_plots/
+qm9.csv
+qm9_clean.csv
+.ipynb_checkpoints/
+qm9_venv/
+notebooks/.ipynb_checkpoints/
+src/__pycache__/
+requirements_full.txt
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
