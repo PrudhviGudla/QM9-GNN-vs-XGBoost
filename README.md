@@ -1,4 +1,4 @@
-# GNN vs. XGBoost: Benchmarking Molecular Property Prediction (QM9)
+# GNN vs. XGBoost: Molecular Property Prediction (QM9)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Geometric-orange)
