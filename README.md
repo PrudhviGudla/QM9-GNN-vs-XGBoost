@@ -33,7 +33,6 @@ The goal was to evaluate whether modern Deep Learning on graphs provides signifi
 │   ├── QM9_EDA_Pre_Processing.ipynb  # Raw SMILES -> Data Cleaning -> RDKit Featurization -> PyG Data
 │   └── QM9_GNN_XGBoost_Training.ipynb # Master training loop & visualization
 ├── src/
-│   ├── __init__.py
 │   ├── dataset.py       # Custom PyG dataset wrapper
 │   ├── dataloading.py   # Data splitters and loaders
 │   ├── models.py        # PyTorch implementations of GCN, GAT, GIN, etc.
