@@ -133,23 +133,29 @@ We handle the installation of PyTorch and PyG **inside the notebook** to ensure 
 
     *(Note: `requirements.txt` only contains lightweight libs like pandas, rdkit, mlflow. It excludes Torch/PyG to prevent version conflicts.)*
 
-3.  **Run the Notebook:**
+3.  **Register your activated virtual environment as a new kernel in Jupyter:**
+    Replace "myenv" with the name you chose for your environment:
+    ```bash
+    python -m ipykernel install --user --name=myenv --display-name="Python (myenv)"
+    ```
+
+4.  **Run the Notebook:**
 
     ```bash
     jupyter notebook
     ```
       * Navigate to the `notebooks/` folder and open the 2 notebooks and follow along
+      * Choose the kernel you created from the list
       * **Crucial Step:** In the first cell of the notebook, update the `cd` command to point to your project's root directory:
         ```python
         %cd "C:/Path/To/Your/QM9-GNN-vs-XGBoost"
         ```
       * Run the installation cells inside the notebook. It will install PyTorch and PyTorch Geometric.
 
-> ** Note on Speed (Windows Users):**
-> If you are using **Python 3.13**, the installation will run in "Standard Mode" (slightly slower) because optimized sparse kernels (`torch_scatter`) are not yet pre-built for 3.13.
->
->   * **For Maximum Speed:** Use Python 3.11 and uncomment, then run the commented cell to install torch_scatter etc. libraries with the correct pytorch version in the index 
->   * **For Convenience:** Python 3.13 works perfectly fine, just ignore any "scatter not found" warnings.
+**Note on Speed (Windows Users):**
+If you are using **Python 3.13**, the installation will run in "Standard Mode" (slightly slower) because optimized sparse kernels (`torch_scatter`) are not yet pre-built for 3.13.
+  * **For Maximum Speed:** Use Python 3.11 and uncomment, then run the commented cell to install torch_scatter etc. libraries with the correct pytorch version in the index 
+  * **For Convenience:** Python 3.13 works perfectly fine, just ignore any "scatter not found" warnings.
 
 ### Option B: Google Colab
 
